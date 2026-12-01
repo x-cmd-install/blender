@@ -18,8 +18,8 @@ Overall score: **3.5 / 10**
 
 Lowest-scoring checks:
 
-- **Packaging** (-1/10) — packaging workflow not detected
 - **Code-Review** (0/10) — Found 0/30 approved changesets -- score normalized to 0
+- **Packaging** (-1/10) — packaging workflow not detected
 - **Dangerous-Workflow** (-1/10) — no workflows found
 
 ## Source
@@ -30,22 +30,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 22,825 · **Forks**: 3,738 · **Open issues**: 0 · **Contributors**: 676
+- **Stars**: 22,875 · **Forks**: 3,754 · **Open issues**: 0 · **Contributors**: 679
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 168070
+- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 168164
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 0 | 0 | 0 | 0 | 634 |
-| last60d | 2026-10-01 | 0 | 0 | 0 | 0 | 0 | 2087 |
-| 90d | 2026-09-01 | 0 | 0 | 0 | 0 | 0 | 2928 |
-| last180d | 2026-06-03 | 0 | 0 | 0 | 0 | 0 | 5342 |
-| 360d | 2025-12-05 | 0 | 0 | 0 | 0 | 0 | 10279 |
-| last720d | 2024-12-10 | 0 | 0 | 0 | 0 | 0 | 23683 |
+| 30d | 2026-11-01 | 0 | 0 | 0 | 0 | 0 | 720 |
+| last60d | 2026-10-02 | 0 | 0 | 0 | 0 | 0 | 2173 |
+| 90d | 2026-09-02 | 0 | 0 | 0 | 0 | 0 | 3014 |
+| last180d | 2026-06-04 | 0 | 0 | 0 | 0 | 0 | 5428 |
+| 360d | 2025-12-06 | 0 | 0 | 0 | 0 | 0 | 10365 |
+| last720d | 2024-12-11 | 0 | 0 | 0 | 0 | 0 | 23723 |
 
 ## Improve this data
 
@@ -56,4 +56,4 @@ Install metadata for blender lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T09:59:08Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T18:48:47Z._

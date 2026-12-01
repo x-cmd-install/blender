@@ -18,8 +18,8 @@ x install blender
 
 评分最低的几项:
 
-- **Packaging** (-1/10) — packaging workflow not detected
 - **Code-Review** (0/10) — Found 0/30 approved changesets -- score normalized to 0
+- **Packaging** (-1/10) — packaging workflow not detected
 - **Dangerous-Workflow** (-1/10) — no workflows found
 
 ## 源代码
@@ -30,22 +30,22 @@ x install blender
 
 ## 流行度
 
-- **Star**: 22,825 · **Fork**: 3,738 · **开放 issue**: 0 · **贡献者**: 676
+- **Star**: 22,875 · **Fork**: 3,754 · **开放 issue**: 0 · **贡献者**: 679
 
 ## 累计统计
 
-- **发布数**: 0 · **已合并 PR**: 0 · **开放 PR**: 0 · **已关闭 issue**: 0 · **开放 issue**: 0 · **提交数**: 168070
+- **发布数**: 0 · **已合并 PR**: 0 · **开放 PR**: 0 · **已关闭 issue**: 0 · **开放 issue**: 0 · **提交数**: 168164
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 0 | 0 | 0 | 0 | 634 |
-| last60d | 2026-10-01 | 0 | 0 | 0 | 0 | 0 | 2087 |
-| 90d | 2026-09-01 | 0 | 0 | 0 | 0 | 0 | 2928 |
-| last180d | 2026-06-03 | 0 | 0 | 0 | 0 | 0 | 5342 |
-| 360d | 2025-12-05 | 0 | 0 | 0 | 0 | 0 | 10279 |
-| last720d | 2024-12-10 | 0 | 0 | 0 | 0 | 0 | 23683 |
+| 30d | 2026-11-01 | 0 | 0 | 0 | 0 | 0 | 720 |
+| last60d | 2026-10-02 | 0 | 0 | 0 | 0 | 0 | 2173 |
+| 90d | 2026-09-02 | 0 | 0 | 0 | 0 | 0 | 3014 |
+| last180d | 2026-06-04 | 0 | 0 | 0 | 0 | 0 | 5428 |
+| 360d | 2025-12-06 | 0 | 0 | 0 | 0 | 0 | 10365 |
+| last720d | 2024-12-11 | 0 | 0 | 0 | 0 | 0 | 23723 |
 
 ## 改进这些数据
 
@@ -56,4 +56,4 @@ blender 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261130.yml` · 2026-11-30T09:59:09Z._
+_数据快照: `data/card/261201.yml` · 2026-12-01T18:48:48Z._
