@@ -30,7 +30,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 23,400 · **Forks**: 3,855 · **Open issues**: 0 · **Contributors**: 689
+- **Stars**: 23,482 · **Forks**: 3,868 · **Open issues**: 0 · **Contributors**: 689
 
 ## Totals (cumulative)
 
@@ -40,12 +40,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 0 | 0 | 0 | 0 | 0 | 943 |
-| last60d | 2026-10-13 | 0 | 0 | 0 | 0 | 0 | 2284 |
-| 90d | 2026-09-13 | 0 | 0 | 0 | 0 | 0 | 3299 |
-| last180d | 2026-06-15 | 0 | 0 | 0 | 0 | 0 | 5497 |
-| 360d | 2025-12-17 | 0 | 0 | 0 | 0 | 0 | 10622 |
-| last720d | 2024-12-22 | 0 | 0 | 0 | 0 | 0 | 23880 |
+| 30d | 2026-11-13 | 0 | 0 | 0 | 0 | 0 | 801 |
+| last60d | 2026-10-14 | 0 | 0 | 0 | 0 | 0 | 1943 |
+| 90d | 2026-09-14 | 0 | 0 | 0 | 0 | 0 | 3096 |
+| last180d | 2026-06-16 | 0 | 0 | 0 | 0 | 0 | 5258 |
+| 360d | 2025-12-18 | 0 | 0 | 0 | 0 | 0 | 10502 |
+| last720d | 2024-12-23 | 0 | 0 | 0 | 0 | 0 | 23875 |
 
 ## Improve this data
 
@@ -56,4 +56,4 @@ Install metadata for blender lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T16:35:47Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T14:29:49Z._
