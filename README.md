@@ -30,22 +30,40 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 23,592 · **Forks**: 3,879 · **Open issues**: 0 · **Contributors**: 689
+- **Stars**: 23,694 · **Forks**: 3,897 · **Open issues**: 0 · **Contributors**: 689
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 168658
+- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 168732
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 0 | 0 | 0 | 0 | 0 | 814 |
-| last60d | 2026-10-15 | 0 | 0 | 0 | 0 | 0 | 1956 |
-| 90d | 2026-09-15 | 0 | 0 | 0 | 0 | 0 | 3109 |
-| last180d | 2026-06-17 | 0 | 0 | 0 | 0 | 0 | 5271 |
-| 360d | 2025-12-19 | 0 | 0 | 0 | 0 | 0 | 10515 |
-| last720d | 2024-12-24 | 0 | 0 | 0 | 0 | 0 | 23864 |
+| 30d | 2026-11-15 | 0 | 0 | 0 | 0 | 0 | 875 |
+| last60d | 2026-10-16 | 0 | 0 | 0 | 0 | 0 | 2022 |
+| 90d | 2026-09-16 | 0 | 0 | 0 | 0 | 0 | 3175 |
+| last180d | 2026-06-18 | 0 | 0 | 0 | 0 | 0 | 5337 |
+| 360d | 2025-12-20 | 0 | 0 | 0 | 0 | 0 | 10581 |
+| last720d | 2024-12-25 | 0 | 0 | 0 | 0 | 0 | 23928 |
+
+## Distribution status
+
+Reported by **508** distros on [repology.org](https://repology.org/project/blender). **14** are ✅ on the latest upstream release, **171** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `5.2.3` | ⚠️ outdated |
+| Debian 14 | `5.2.3` | ⚠️ outdated |
+| Debian 13 | `4.3.2` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `5.0.1` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `4.0.2` | ⚠️ outdated |
+| Arch | `5.3.1` | ✅ latest |
+| Fedora rawhide | `5.3.1` | ✅ latest |
+| Nix unstable | `5.3.1` | ✅ latest |
+| Void | `5.0.0` | ⚠️ outdated |
+| Alpine edge | `5.2.5` | ⚠️ outdated |
+| openSUSE Tumbleweed | `4.5.17` | 🪦 legacy |
 
 ## Improve this data
 
@@ -56,4 +74,4 @@ Install metadata for blender lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T16:10:13Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T20:38:26Z._
