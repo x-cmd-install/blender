@@ -1,41 +1,16 @@
-- repo: manjaro_stable
-  subrepo: extra
+- repo: alpine_3_25
+  subrepo: community
   srcname: blender
-  binname: blender
-  visiblename: blender
-  version: 5.2.3
-  origversion: 17:5.2.3-5
+  binname: py3-blender
+  visiblename: py3-blender
+  version: 5.2.4
+  origversion: 5.2.4-r0
   status: outdated
-  summary: A fully integrated 3D graphics creation suite
+  summary: Blender modules for Python 3
+  maintainers:
+    - main@lmarz.org
   licenses:
-    - Apache-2.0
-    - BSD-2-Clause
-    - BSD-3-Clause
     - GPL-2.0-or-later
-    - GPL-3.0-or-later
-    - LGPL-2.1-or-later
-    - MIT
-    - MPL-2.0
-    - Zlib
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: blender
-  binname: blender
-  visiblename: blender
-  version: 5.3.0
-  origversion: 17:5.3.0-2
-  status: outdated
-  summary: A fully integrated 3D graphics creation suite
-  licenses:
-    - Apache-2.0
-    - BSD-2-Clause
-    - BSD-3-Clause
-    - GPL-2.0-or-later
-    - GPL-3.0-or-later
-    - LGPL-2.1-or-later
-    - MIT
-    - MPL-2.0
-    - Zlib
 - repo: alpine_3_25
   subrepo: community
   srcname: blender
@@ -62,25 +37,22 @@
     - main@lmarz.org
   licenses:
     - GPL-2.0-or-later
-- repo: manjaro_unstable
-  subrepo: extra
+- repo: devuan_unstable
+  subrepo: unstable/main
   srcname: blender
-  binname: blender
+  binnames:
+    - blender
+    - blender-data
   visiblename: blender
   version: 5.3.1
-  origversion: 17:5.3.1-2
+  origversion: 5.3.1+dfsg-1
   status: newest
-  summary: A fully integrated 3D graphics creation suite
-  licenses:
-    - Apache-2.0
-    - BSD-2-Clause
-    - BSD-3-Clause
-    - GPL-2.0-or-later
-    - GPL-3.0-or-later
-    - LGPL-2.1-or-later
-    - MIT
-    - MPL-2.0
-    - Zlib
+  maintainers:
+    - debian-multimedia@lists.debian.org
+    - antoine.lassagne@canonical.com
+    - mfv@debian.org
+  categories:
+    - graphics
 - repo: alpine_3_25
   subrepo: community
   srcname: blender
@@ -103,32 +75,6 @@
   origversion: 5.2.4-r0
   status: outdated
   summary: Blender shared runtime data and add-on scripts
-  maintainers:
-    - main@lmarz.org
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_25
-  subrepo: community
-  srcname: blender
-  binname: py3-blender
-  visiblename: py3-blender
-  version: 5.2.4
-  origversion: 5.2.4-r0
-  status: outdated
-  summary: Blender modules for Python 3
-  maintainers:
-    - main@lmarz.org
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_edge
-  subrepo: community
-  srcname: blender
-  binname: py3-blender
-  visiblename: py3-blender
-  version: 5.2.5
-  origversion: 5.2.5-r2
-  status: outdated
-  summary: Blender modules for Python 3
   maintainers:
     - main@lmarz.org
   licenses:
@@ -181,6 +127,19 @@
   origversion: 5.2.5-r2
   status: outdated
   summary: Blender shared runtime data and add-on scripts
+  maintainers:
+    - main@lmarz.org
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_edge
+  subrepo: community
+  srcname: blender
+  binname: py3-blender
+  visiblename: py3-blender
+  version: 5.2.5
+  origversion: 5.2.5-r2
+  status: outdated
+  summary: Blender modules for Python 3
   maintainers:
     - main@lmarz.org
   licenses:
@@ -354,6 +313,22 @@
     - yrds@aur
   licenses:
     - GPL
+- repo: debian_unstable
+  subrepo: sid/main
+  srcname: blender
+  binnames:
+    - blender
+    - blender-data
+  visiblename: blender
+  version: 5.3.1
+  origversion: 5.3.1+dfsg-1
+  status: newest
+  maintainers:
+    - debian-multimedia@lists.debian.org
+    - antoine.lassagne@canonical.com
+    - mfv@debian.org
+  categories:
+    - graphics
 - repo: artix
   subrepo: galaxy
   srcname: blender
@@ -378,9 +353,9 @@
   srcname: blender
   binname: blender
   visiblename: blender
-  version: 5.3.0
-  origversion: 5.3.0-r0
-  status: outdated
+  version: 5.3.1
+  origversion: 5.3.1-r0
+  status: newest
   summary: 3D creation suite
   licenses:
     - GPL-2.0-or-later
@@ -389,9 +364,9 @@
   srcname: blender
   binname: blender-doc
   visiblename: blender-doc
-  version: 5.3.0
-  origversion: 5.3.0-r0
-  status: outdated
+  version: 5.3.1
+  origversion: 5.3.1-r0
+  status: newest
   summary: 3D creation suite (documentation)
   licenses:
     - GPL-2.0-or-later
@@ -400,9 +375,9 @@
   srcname: blender
   binname: blender-man
   visiblename: blender-man
-  version: 5.3.0
-  origversion: 5.3.0-r0
-  status: outdated
+  version: 5.3.1
+  origversion: 5.3.1-r0
+  status: newest
   summary: 3D creation suite (manual pages)
   licenses:
     - GPL-2.0-or-later
@@ -411,9 +386,9 @@
   srcname: blender
   binname: blender-pycache
   visiblename: blender-pycache
-  version: 5.3.0
-  origversion: 5.3.0-r0
-  status: outdated
+  version: 5.3.1
+  origversion: 5.3.1-r0
+  status: newest
   summary: 3D creation suite (Python bytecode)
   licenses:
     - GPL-2.0-or-later
@@ -449,23 +424,7 @@
   visiblename: blender
   version: 5.2.3
   origversion: 5.2.3+dfsg-1
-  status: outdated
-  maintainers:
-    - debian-multimedia@lists.debian.org
-    - antoine.lassagne@canonical.com
-    - mfv@debian.org
-  categories:
-    - graphics
-- repo: devuan_unstable
-  subrepo: unstable/main
-  srcname: blender
-  binnames:
-    - blender
-    - blender-data
-  visiblename: blender
-  version: 5.2.3
-  origversion: 5.2.3+dfsg-1
-  status: outdated
+  status: legacy
   maintainers:
     - debian-multimedia@lists.debian.org
     - antoine.lassagne@canonical.com
@@ -648,7 +607,7 @@
 - repo: homebrew_casks
   srcname: blender@lts
   visiblename: Blender LTS
-  version: 5.2.5
+  version: 5.2.6
   origversion: null
   status: legacy
   summary: 3D creation suite
@@ -821,6 +780,63 @@
     - Apache-2.0
   categories:
     - media-gfx
+- repo: manjaro_stable
+  subrepo: extra
+  srcname: blender
+  binname: blender
+  visiblename: blender
+  version: 5.2.3
+  origversion: 17:5.2.3-5
+  status: outdated
+  summary: A fully integrated 3D graphics creation suite
+  licenses:
+    - Apache-2.0
+    - BSD-2-Clause
+    - BSD-3-Clause
+    - GPL-2.0-or-later
+    - GPL-3.0-or-later
+    - LGPL-2.1-or-later
+    - MIT
+    - MPL-2.0
+    - Zlib
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: blender
+  binname: blender
+  visiblename: blender
+  version: 5.3.1
+  origversion: 17:5.3.1-2
+  status: newest
+  summary: A fully integrated 3D graphics creation suite
+  licenses:
+    - Apache-2.0
+    - BSD-2-Clause
+    - BSD-3-Clause
+    - GPL-2.0-or-later
+    - GPL-3.0-or-later
+    - LGPL-2.1-or-later
+    - MIT
+    - MPL-2.0
+    - Zlib
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: blender
+  binname: blender
+  visiblename: blender
+  version: 5.3.1
+  origversion: 17:5.3.1-2
+  status: newest
+  summary: A fully integrated 3D graphics creation suite
+  licenses:
+    - Apache-2.0
+    - BSD-2-Clause
+    - BSD-3-Clause
+    - GPL-2.0-or-later
+    - GPL-3.0-or-later
+    - LGPL-2.1-or-later
+    - MIT
+    - MPL-2.0
+    - Zlib
 - repo: msys2_clang64
   srcname: mingw-w64-blender
   binname: mingw-w64-clang-x86_64-blender
@@ -1069,6 +1085,16 @@
     - GPL-2.0-or-later AND CC-BY-4.0 AND Apache-2.0 WITH Trademark-Clause AND Apache-2.0
   categories:
     - Productivity/Graphics/3D Editors
+- repo: slackbuilds
+  srcname: graphics/Blender
+  visiblename: graphics/Blender
+  version: 5.3.0
+  origversion: null
+  status: outdated
+  maintainers:
+    - chris.willing@linux.com
+  categories:
+    - graphics
 - repo: opensuse_graphics_tumbleweed
   srcname: blender-5.2
   binnames:
@@ -1200,16 +1226,13 @@
   status: newest
   licenses:
     - GPL-3.0-or-later
-- repo: slackbuilds
-  srcname: graphics/Blender
-  visiblename: graphics/Blender
-  version: 5.3.0
-  origversion: null
+- repo: pld
+  srcname: blender
+  visiblename: blender
+  version: 5.2.2
+  origversion: 5.2.2-4
   status: outdated
-  maintainers:
-    - chris.willing@linux.com
-  categories:
-    - graphics
+  vulnerable: true
 - repo: t2
   srcname: blender
   visiblename: blender
@@ -1246,32 +1269,29 @@
     - blender
     - blender-data
   visiblename: blender
-  version: 5.2.3
-  origversion: 5.2.3+dfsg-1build1
-  status: outdated
+  version: 5.3.1
+  origversion: 5.3.1+dfsg-1
+  status: newest
   maintainers:
     - debian-multimedia@lists.debian.org
     - antoine.lassagne@canonical.com
     - mfv@debian.org
   categories:
     - universe/graphics
-- repo: npackd_stable
-  srcname: org.blender.Blender
-  binname: org.blender.Blender
-  visiblename: Blender
-  version: "2.66"
+- repo: gnuguix
+  srcname: blender
+  binname: blender
+  visiblename: blender
+  version: 4.5.10
   origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Productivity
+  status: outdated
+  summary: 3D graphics creation suite
   vulnerable: true
 - repo: npackd_stable
   srcname: org.blender.Blender
   binname: org.blender.Blender
   visiblename: Blender
-  version: 2.66.1
+  version: "2.76"
   origversion: null
   status: legacy
   licenses:
@@ -1303,11 +1323,27 @@
   categories:
     - Productivity
   vulnerable: true
+- repo: deepin_23
+  subrepo: community
+  srcname: blender
+  binnames:
+    - blender
+    - blender-data
+  visiblename: blender
+  version: 4.1.1
+  origversion: 4.1.1+dfsg-3
+  status: outdated
+  maintainers:
+    - debian-multimedia@lists.debian.org
+    - mfv@debian.org
+  categories:
+    - graphics
+  vulnerable: true
 - repo: npackd_stable
   srcname: org.blender.Blender
   binname: org.blender.Blender
   visiblename: Blender
-  version: 2.72.2
+  version: "2.78"
   origversion: null
   status: legacy
   licenses:
@@ -1315,17 +1351,28 @@
   categories:
     - Productivity
   vulnerable: true
-- repo: npackd_stable
-  srcname: org.blender.Blender
-  binname: org.blender.Blender
-  visiblename: Blender
-  version: "2.74"
+- repo: nix_stable_24_11
+  srcname: blender
+  visiblename: blender
+  version: 4.2.3
   origversion: null
-  status: legacy
+  status: outdated
+  summary: 3D Creation/Animation/Publishing System
+  maintainers:
+    - andrew@johnandrewmarshall.com
+    - veprbl@gmail.com
   licenses:
-    - GPLv2
-  categories:
-    - Productivity
+    - GPL-2.0-or-later
+  vulnerable: true
+- repo: gobolinux
+  srcname: Blender
+  visiblename: Blender
+  version: 2.48a
+  origversion: null
+  status: outdated
+  summary: A very fast and versatile 3D graphics creation suite.
+  licenses:
+    - GNU General Public License (GPL)
   vulnerable: true
 - repo: alpine_3_18
   subrepo: community
@@ -1383,18 +1430,6 @@
   licenses:
     - GPL-2.0-or-later
   vulnerable: true
-- repo: npackd_stable
-  srcname: org.blender.Blender
-  binname: org.blender.Blender
-  visiblename: Blender
-  version: 2.75.1
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Productivity
-  vulnerable: true
 - repo: alpine_3_18
   subrepo: community
   srcname: blender
@@ -1412,20 +1447,6 @@
 - repo: alpine_3_19
   subrepo: community
   srcname: blender
-  binname: py3-blender
-  visiblename: py3-blender
-  version: 4.0.1
-  origversion: 4.0.1-r2
-  status: outdated
-  summary: Blender modules for Python 3
-  maintainers:
-    - main@lmarz.org
-  licenses:
-    - GPL-2.0-or-later
-  vulnerable: true
-- repo: alpine_3_19
-  subrepo: community
-  srcname: blender
   binname: blender
   visiblename: blender
   version: 4.0.1
@@ -1460,149 +1481,149 @@
   origversion: 4.0.1-r2
   status: outdated
   summary: 3D Creation/Animation/Publishing System (headless build)
-  maintainers:
-    - main@lmarz.org
-  licenses:
-    - GPL-2.0-or-later
-  vulnerable: true
-- repo: alpine_3_19
-  subrepo: community
-  srcname: blender
-  binname: blender-shared
-  visiblename: blender-shared
-  version: 4.0.1
-  origversion: 4.0.1-r2
-  status: outdated
-  summary: Blender shared runtime data and add-on scripts
-  maintainers:
-    - main@lmarz.org
-  licenses:
-    - GPL-2.0-or-later
-  vulnerable: true
-- repo: alpine_3_20
-  subrepo: community
-  srcname: blender
-  binname: blender
-  visiblename: blender
-  version: 4.1.1
-  origversion: 4.1.1-r2
-  status: outdated
-  summary: 3D Creation/Animation/Publishing System
-  maintainers:
-    - main@lmarz.org
-  licenses:
-    - GPL-2.0-or-later
-  vulnerable: true
-- repo: alpine_3_20
-  subrepo: community
-  srcname: blender
-  binname: blender-doc
-  visiblename: blender-doc
-  version: 4.1.1
-  origversion: 4.1.1-r2
-  status: outdated
-  summary: 3D Creation/Animation/Publishing System (documentation)
-  maintainers:
-    - main@lmarz.org
-  licenses:
-    - GPL-2.0-or-later
-  vulnerable: true
-- repo: alpine_3_20
-  subrepo: community
-  srcname: blender
-  binname: blender-headless
-  visiblename: blender-headless
-  version: 4.1.1
-  origversion: 4.1.1-r2
-  status: outdated
-  summary: 3D Creation/Animation/Publishing System (headless build)
-  maintainers:
-    - main@lmarz.org
-  licenses:
-    - GPL-2.0-or-later
-  vulnerable: true
-- repo: alpine_3_20
-  subrepo: community
-  srcname: blender
-  binname: blender-shared
-  visiblename: blender-shared
-  version: 4.1.1
-  origversion: 4.1.1-r2
-  status: outdated
-  summary: Blender shared runtime data and add-on scripts
-  maintainers:
-    - main@lmarz.org
-  licenses:
-    - GPL-2.0-or-later
-  vulnerable: true
-- repo: alpine_3_20
-  subrepo: community
-  srcname: blender
-  binname: py3-blender
-  visiblename: py3-blender
-  version: 4.1.1
-  origversion: 4.1.1-r2
-  status: outdated
-  summary: Blender modules for Python 3
-  maintainers:
-    - main@lmarz.org
-  licenses:
-    - GPL-2.0-or-later
-  vulnerable: true
-- repo: alpine_3_21
-  subrepo: community
-  srcname: blender
-  binname: py3-blender
-  visiblename: py3-blender
-  version: 4.3.0
-  origversion: 4.3.0-r0
-  status: outdated
-  summary: Blender modules for Python 3
-  maintainers:
-    - main@lmarz.org
-  licenses:
-    - GPL-2.0-or-later
-  vulnerable: true
-- repo: alpine_3_21
-  subrepo: community
-  srcname: blender
-  binname: blender
-  visiblename: blender
-  version: 4.3.0
-  origversion: 4.3.0-r0
-  status: outdated
-  summary: 3D Creation/Animation/Publishing System
-  maintainers:
-    - main@lmarz.org
-  licenses:
-    - GPL-2.0-or-later
-  vulnerable: true
-- repo: alpine_3_21
-  subrepo: community
-  srcname: blender
-  binname: blender-doc
-  visiblename: blender-doc
-  version: 4.3.0
-  origversion: 4.3.0-r0
-  status: outdated
-  summary: 3D Creation/Animation/Publishing System (documentation)
   maintainers:
     - main@lmarz.org
   licenses:
     - GPL-2.0-or-later
   vulnerable: true
 - repo: aur
-  srcname: blender-3.3-bin
-  binname: blender-3.3-bin
-  visiblename: blender-3.3-bin
-  version: 3.3.231115.f0cc0a89efa2
-  origversion: 3.3.231115.f0cc0a89efa2-1
-  status: legacy
-  summary: A fully integrated 3D graphics creation suite
+  srcname: blender-2.7
+  binname: blender-2.7
+  visiblename: blender-2.7
+  version: 2.79b
+  origversion: 2.79b-5
+  status: outdated
+  summary: Keeping Blender 2.79b up-to-date with modern compiler and libs
   maintainers:
-    - notfood@aur
+    - bartus@aur
   licenses:
     - GPL
+  vulnerable: true
+- repo: alpine_3_19
+  subrepo: community
+  srcname: blender
+  binname: blender-shared
+  visiblename: blender-shared
+  version: 4.0.1
+  origversion: 4.0.1-r2
+  status: outdated
+  summary: Blender shared runtime data and add-on scripts
+  maintainers:
+    - main@lmarz.org
+  licenses:
+    - GPL-2.0-or-later
+  vulnerable: true
+- repo: alpine_3_19
+  subrepo: community
+  srcname: blender
+  binname: py3-blender
+  visiblename: py3-blender
+  version: 4.0.1
+  origversion: 4.0.1-r2
+  status: outdated
+  summary: Blender modules for Python 3
+  maintainers:
+    - main@lmarz.org
+  licenses:
+    - GPL-2.0-or-later
+  vulnerable: true
+- repo: alpine_3_20
+  subrepo: community
+  srcname: blender
+  binname: py3-blender
+  visiblename: py3-blender
+  version: 4.1.1
+  origversion: 4.1.1-r2
+  status: outdated
+  summary: Blender modules for Python 3
+  maintainers:
+    - main@lmarz.org
+  licenses:
+    - GPL-2.0-or-later
+  vulnerable: true
+- repo: alpine_3_20
+  subrepo: community
+  srcname: blender
+  binname: blender
+  visiblename: blender
+  version: 4.1.1
+  origversion: 4.1.1-r2
+  status: outdated
+  summary: 3D Creation/Animation/Publishing System
+  maintainers:
+    - main@lmarz.org
+  licenses:
+    - GPL-2.0-or-later
+  vulnerable: true
+- repo: alpine_3_20
+  subrepo: community
+  srcname: blender
+  binname: blender-doc
+  visiblename: blender-doc
+  version: 4.1.1
+  origversion: 4.1.1-r2
+  status: outdated
+  summary: 3D Creation/Animation/Publishing System (documentation)
+  maintainers:
+    - main@lmarz.org
+  licenses:
+    - GPL-2.0-or-later
+  vulnerable: true
+- repo: alpine_3_20
+  subrepo: community
+  srcname: blender
+  binname: blender-headless
+  visiblename: blender-headless
+  version: 4.1.1
+  origversion: 4.1.1-r2
+  status: outdated
+  summary: 3D Creation/Animation/Publishing System (headless build)
+  maintainers:
+    - main@lmarz.org
+  licenses:
+    - GPL-2.0-or-later
+  vulnerable: true
+- repo: alpine_3_20
+  subrepo: community
+  srcname: blender
+  binname: blender-shared
+  visiblename: blender-shared
+  version: 4.1.1
+  origversion: 4.1.1-r2
+  status: outdated
+  summary: Blender shared runtime data and add-on scripts
+  maintainers:
+    - main@lmarz.org
+  licenses:
+    - GPL-2.0-or-later
+  vulnerable: true
+- repo: alpine_3_21
+  subrepo: community
+  srcname: blender
+  binname: blender
+  visiblename: blender
+  version: 4.3.0
+  origversion: 4.3.0-r0
+  status: outdated
+  summary: 3D Creation/Animation/Publishing System
+  maintainers:
+    - main@lmarz.org
+  licenses:
+    - GPL-2.0-or-later
+  vulnerable: true
+- repo: alpine_3_21
+  subrepo: community
+  srcname: blender
+  binname: blender-doc
+  visiblename: blender-doc
+  version: 4.3.0
+  origversion: 4.3.0-r0
+  status: outdated
+  summary: 3D Creation/Animation/Publishing System (documentation)
+  maintainers:
+    - main@lmarz.org
+  licenses:
+    - GPL-2.0-or-later
   vulnerable: true
 - repo: alpine_3_21
   subrepo: community
@@ -1618,6 +1639,20 @@
   licenses:
     - GPL-2.0-or-later
   vulnerable: true
+- repo: deepin_25
+  subrepo: community
+  srcname: blender
+  binnames:
+    - blender
+    - blender-data
+  visiblename: blender
+  version: 4.3.2
+  origversion: 4.3.2+dfsg-2deepin1
+  status: outdated
+  maintainers:
+    - debian-multimedia@lists.debian.org
+    - mfv@debian.org
+  vulnerable: true
 - repo: alpine_3_21
   subrepo: community
   srcname: blender
@@ -1632,13 +1667,13 @@
   licenses:
     - GPL-2.0-or-later
   vulnerable: true
-- repo: alpine_3_22
+- repo: alpine_3_21
   subrepo: community
   srcname: blender
   binname: py3-blender
   visiblename: py3-blender
-  version: 4.4.3
-  origversion: 4.4.3-r0
+  version: 4.3.0
+  origversion: 4.3.0-r0
   status: outdated
   summary: Blender modules for Python 3
   maintainers:
@@ -1702,6 +1737,20 @@
   licenses:
     - GPL-2.0-or-later
   vulnerable: true
+- repo: alpine_3_22
+  subrepo: community
+  srcname: blender
+  binname: py3-blender
+  visiblename: py3-blender
+  version: 4.4.3
+  origversion: 4.4.3-r0
+  status: outdated
+  summary: Blender modules for Python 3
+  maintainers:
+    - main@lmarz.org
+  licenses:
+    - GPL-2.0-or-later
+  vulnerable: true
 - repo: alpine_3_23
   subrepo: community
   srcname: blender
@@ -1730,16 +1779,6 @@
   licenses:
     - GPL-2.0-or-later
   vulnerable: true
-- repo: wikidata
-  srcname: Q173136
-  visiblename: Blender
-  version: "2.50"
-  origversion: null
-  status: legacy
-  summary: 3D computer graphics software (free and open-source)
-  licenses:
-    - GNU General Public License, version 3.0
-  vulnerable: true
 - repo: alpine_3_23
   subrepo: community
   srcname: blender
@@ -1753,6 +1792,22 @@
     - main@lmarz.org
   licenses:
     - GPL-2.0-or-later
+  vulnerable: true
+- repo: devuan_4_0
+  subrepo: chimaera/main
+  srcname: blender
+  binnames:
+    - blender
+    - blender-data
+  visiblename: blender
+  version: 2.83.5
+  origversion: 2.83.5+dfsg-5+deb11u1
+  status: outdated
+  maintainers:
+    - debian-multimedia@lists.debian.org
+    - mfv@debian.org
+  categories:
+    - graphics
   vulnerable: true
 - repo: alpine_3_23
   subrepo: community
@@ -1856,7 +1911,7 @@
   srcname: org.blender.Blender
   binname: org.blender.Blender
   visiblename: Blender
-  version: "2.76"
+  version: "2.69"
   origversion: null
   status: legacy
   licenses:
@@ -1878,15 +1933,15 @@
     - graphics
   vulnerable: true
 - repo: aur
-  srcname: blender-2.7
-  binname: blender-2.7
-  visiblename: blender-2.7
-  version: 2.79b
-  origversion: 2.79b-5
-  status: outdated
-  summary: Keeping Blender 2.79b up-to-date with modern compiler and libs
+  srcname: blender-3.3-bin
+  binname: blender-3.3-bin
+  visiblename: blender-3.3-bin
+  version: 3.3.231115.f0cc0a89efa2
+  origversion: 3.3.231115.f0cc0a89efa2-1
+  status: legacy
+  summary: A fully integrated 3D graphics creation suite
   maintainers:
-    - bartus@aur
+    - notfood@aur
   licenses:
     - GPL
   vulnerable: true
@@ -1946,7 +2001,7 @@
   srcname: org.blender.Blender
   binname: org.blender.Blender
   visiblename: Blender
-  version: 2.67.2
+  version: "2.70"
   origversion: null
   status: legacy
   licenses:
@@ -1965,7 +2020,7 @@
     - GPLv3+
   vulnerable: true
 - repo: debian_11
-  subrepo: bullseye/main
+  subrepo: bullseye-security/main
   srcname: blender
   binnames:
     - blender
@@ -1981,7 +2036,7 @@
     - graphics
   vulnerable: true
 - repo: debian_11
-  subrepo: bullseye-security/main
+  subrepo: bullseye/main
   srcname: blender
   binnames:
     - blender
@@ -2028,64 +2083,6 @@
   categories:
     - graphics
   vulnerable: true
-- repo: npackd_stable
-  srcname: org.blender.Blender
-  binname: org.blender.Blender
-  visiblename: Blender
-  version: 2.68.1
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Productivity
-  vulnerable: true
-- repo: deepin_23
-  subrepo: community
-  srcname: blender
-  binnames:
-    - blender
-    - blender-data
-  visiblename: blender
-  version: 4.1.1
-  origversion: 4.1.1+dfsg-3
-  status: outdated
-  maintainers:
-    - debian-multimedia@lists.debian.org
-    - mfv@debian.org
-  categories:
-    - graphics
-  vulnerable: true
-- repo: deepin_25
-  subrepo: community
-  srcname: blender
-  binnames:
-    - blender
-    - blender-data
-  visiblename: blender
-  version: 4.3.2
-  origversion: 4.3.2+dfsg-2deepin1
-  status: outdated
-  maintainers:
-    - debian-multimedia@lists.debian.org
-    - mfv@debian.org
-  vulnerable: true
-- repo: devuan_4_0
-  subrepo: chimaera/main
-  srcname: blender
-  binnames:
-    - blender
-    - blender-data
-  visiblename: blender
-  version: 2.83.5
-  origversion: 2.83.5+dfsg-5+deb11u1
-  status: outdated
-  maintainers:
-    - debian-multimedia@lists.debian.org
-    - mfv@debian.org
-  categories:
-    - graphics
-  vulnerable: true
 - repo: epel_7
   srcname: blender
   visiblename: blender
@@ -2115,18 +2112,23 @@
   categories:
     - Unspecified
   vulnerable: true
-- repo: nix_stable_24_05
+- repo: fedora_40
+  subrepo: release
   srcname: blender
+  binnames:
+    - blender
+    - blender-rpm-macros
+    - blender-debuginfo
+    - blender-debugsource
   visiblename: blender
-  version: 4.1.1
-  origversion: null
-  status: outdated
-  summary: 3D Creation/Animation/Publishing System
-  maintainers:
-    - cillian.deroiste@gmail.com
-    - veprbl@gmail.com
+  version: 4.0.2
+  origversion: 1:4.0.2-1.fc40
+  status: legacy
+  summary: 3D modeling, animation, rendering and post-production
   licenses:
     - GPL-2.0-or-later
+  categories:
+    - Unspecified
   vulnerable: true
 - repo: fedora_40
   subrepo: updates
@@ -2146,23 +2148,18 @@
   categories:
     - Unspecified
   vulnerable: true
-- repo: fedora_40
-  subrepo: release
+- repo: nix_stable_24_05
   srcname: blender
-  binnames:
-    - blender
-    - blender-rpm-macros
-    - blender-debuginfo
-    - blender-debugsource
   visiblename: blender
-  version: 4.0.2
-  origversion: 1:4.0.2-1.fc40
-  status: legacy
-  summary: 3D modeling, animation, rendering and post-production
+  version: 4.1.1
+  origversion: null
+  status: outdated
+  summary: 3D Creation/Animation/Publishing System
+  maintainers:
+    - cillian.deroiste@gmail.com
+    - veprbl@gmail.com
   licenses:
     - GPL-2.0-or-later
-  categories:
-    - Unspecified
   vulnerable: true
 - repo: fedora_41
   subrepo: updates
@@ -2195,31 +2192,6 @@
     - GPL-2.0-or-later
   categories:
     - Unspecified
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.blender.Blender
-  binname: org.blender.Blender
-  visiblename: Blender
-  version: "2.69"
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Productivity
-  vulnerable: true
-- repo: nix_stable_24_05
-  srcname: blender-hip
-  visiblename: blender
-  version: 4.1.1
-  origversion: null
-  status: outdated
-  summary: 3D Creation/Animation/Publishing System
-  maintainers:
-    - cillian.deroiste@gmail.com
-    - veprbl@gmail.com
-  licenses:
-    - GPL-2.0-or-later
   vulnerable: true
 - repo: fedora_42
   subrepo: updates
@@ -2284,6 +2256,18 @@
     - Apache-2.0 AND BSD-3-Clause AND GPL-2.0-or-later AND GPL-3.0-or-later AND Zlib
   categories:
     - Unspecified
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.blender.Blender
+  binname: org.blender.Blender
+  visiblename: Blender
+  version: "2.71"
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Productivity
   vulnerable: true
 - repo: fedora_44
   subrepo: release
@@ -2360,6 +2344,16 @@
   categories:
     - media-gfx
   vulnerable: true
+- repo: wikidata
+  srcname: Q173136
+  visiblename: Blender
+  version: "2.60"
+  origversion: null
+  status: legacy
+  summary: 3D computer graphics software (free and open-source)
+  licenses:
+    - GNU General Public License, version 3.0
+  vulnerable: true
 - repo: gentoo
   srcname: media-gfx/blender-bin
   visiblename: media-gfx/blender-bin
@@ -2428,18 +2422,6 @@
   categories:
     - media-gfx
   vulnerable: true
-- repo: npackd_stable
-  srcname: org.blender.Blender
-  binname: org.blender.Blender
-  visiblename: Blender
-  version: "2.70"
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Productivity
-  vulnerable: true
 - repo: gentoo
   srcname: media-gfx/blender
   visiblename: media-gfx/blender
@@ -2472,24 +2454,17 @@
   categories:
     - media-gfx
   vulnerable: true
-- repo: gnuguix
-  srcname: blender
-  binname: blender
-  visiblename: blender
-  version: 4.5.10
-  origversion: null
-  status: outdated
-  summary: 3D graphics creation suite
-  vulnerable: true
-- repo: gobolinux
-  srcname: Blender
+- repo: npackd_stable
+  srcname: org.blender.Blender
+  binname: org.blender.Blender
   visiblename: Blender
-  version: 2.48a
+  version: 2.72.2
   origversion: null
-  status: outdated
-  summary: A very fast and versatile 3D graphics creation suite.
+  status: legacy
   licenses:
-    - GNU General Public License (GPL)
+    - GPLv2
+  categories:
+    - Productivity
   vulnerable: true
 - repo: haikuports_master
   srcname: media-gfx/blender
@@ -2534,6 +2509,19 @@
   categories:
     - media-gfx
   vulnerable: true
+- repo: nix_stable_24_05
+  srcname: blender-hip
+  visiblename: blender
+  version: 4.1.1
+  origversion: null
+  status: outdated
+  summary: 3D Creation/Animation/Publishing System
+  maintainers:
+    - cillian.deroiste@gmail.com
+    - veprbl@gmail.com
+  licenses:
+    - GPL-2.0-or-later
+  vulnerable: true
 - repo: liguros_stable
   srcname: media-gfx/blender
   visiblename: media-gfx/blender
@@ -2549,6 +2537,18 @@
     - GPL-3+ cycles? ( Apache-2.0 )
   categories:
     - media-gfx
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.blender.Blender
+  binname: org.blender.Blender
+  visiblename: Blender
+  version: "2.74"
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Productivity
   vulnerable: true
 - repo: liguros_stable
   srcname: media-gfx/blender-bin
@@ -2698,18 +2698,6 @@
   categories:
     - media-gfx
   vulnerable: true
-- repo: npackd_stable
-  srcname: org.blender.Blender
-  binname: org.blender.Blender
-  visiblename: Blender
-  version: "2.71"
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Productivity
-  vulnerable: true
 - repo: liguros_develop
   srcname: media-gfx/blender
   visiblename: media-gfx/blender
@@ -2759,6 +2747,18 @@
     - Apache-2.0
   categories:
     - media-gfx
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.blender.Blender
+  binname: org.blender.Blender
+  visiblename: Blender
+  version: 2.63.1
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Productivity
   vulnerable: true
 - repo: liguros_develop
   srcname: media-gfx/blender-bin
@@ -2886,18 +2886,17 @@
   categories:
     - graphics
   vulnerable: true
-- repo: nix_stable_24_11
-  srcname: blender
-  visiblename: blender
-  version: 4.2.3
+- repo: npackd_stable
+  srcname: org.blender.Blender
+  binname: org.blender.Blender
+  visiblename: Blender
+  version: 2.75.1
   origversion: null
-  status: outdated
-  summary: 3D Creation/Animation/Publishing System
-  maintainers:
-    - andrew@johnandrewmarshall.com
-    - veprbl@gmail.com
+  status: legacy
   licenses:
-    - GPL-2.0-or-later
+    - GPLv2
+  categories:
+    - Productivity
   vulnerable: true
 - repo: nix_stable_24_11
   srcname: blender-hip
@@ -3089,18 +3088,6 @@
   srcname: org.blender.Blender
   binname: org.blender.Blender
   visiblename: Blender
-  version: 2.63.1
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Productivity
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.blender.Blender
-  binname: org.blender.Blender
-  visiblename: Blender
   version: 2.64.1
   origversion: null
   status: legacy
@@ -3125,7 +3112,43 @@
   srcname: org.blender.Blender
   binname: org.blender.Blender
   visiblename: Blender
-  version: "2.78"
+  version: "2.66"
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Productivity
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.blender.Blender
+  binname: org.blender.Blender
+  visiblename: Blender
+  version: 2.66.1
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Productivity
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.blender.Blender
+  binname: org.blender.Blender
+  visiblename: Blender
+  version: 2.67.2
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Productivity
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.blender.Blender
+  binname: org.blender.Blender
+  visiblename: Blender
+  version: 2.68.1
   origversion: null
   status: legacy
   licenses:
@@ -3300,6 +3323,16 @@
     - GPLv2
   categories:
     - Productivity
+  vulnerable: true
+- repo: wikidata
+  srcname: Q173136
+  visiblename: Blender
+  version: "2.66"
+  origversion: null
+  status: legacy
+  summary: 3D computer graphics software (free and open-source)
+  licenses:
+    - GNU General Public License, version 3.0
   vulnerable: true
 - repo: npackd_stable64
   srcname: org.blender.Blender64
@@ -3985,6 +4018,16 @@
   categories:
     - Productivity
   vulnerable: true
+- repo: wikidata
+  srcname: Q173136
+  visiblename: Blender
+  version: "2.67"
+  origversion: null
+  status: legacy
+  summary: 3D computer graphics software (free and open-source)
+  licenses:
+    - GNU General Public License, version 3.0
+  vulnerable: true
 - repo: npackd_stable64
   srcname: org.blender.Blender64
   binname: org.blender.Blender64
@@ -4189,16 +4232,6 @@
   categories:
     - Productivity
   vulnerable: true
-- repo: wikidata
-  srcname: Q173136
-  visiblename: Blender
-  version: "2.60"
-  origversion: null
-  status: legacy
-  summary: 3D computer graphics software (free and open-source)
-  licenses:
-    - GNU General Public License, version 3.0
-  vulnerable: true
 - repo: npackd_stable64
   srcname: org.blender.Blender64
   binname: org.blender.Blender64
@@ -4222,6 +4255,16 @@
     - GPLv2
   categories:
     - Productivity
+  vulnerable: true
+- repo: wikidata
+  srcname: Q173136
+  visiblename: Blender
+  version: "2.68"
+  origversion: null
+  status: legacy
+  summary: 3D computer graphics software (free and open-source)
+  licenses:
+    - GNU General Public License, version 3.0
   vulnerable: true
 - repo: npackd_stable64
   srcname: org.blender.Blender64
@@ -4367,17 +4410,6 @@
   categories:
     - Productivity
   vulnerable: true
-- repo: slackbuilds
-  srcname: graphics/blender
-  visiblename: graphics/blender
-  version: 5.1.1
-  origversion: null
-  status: legacy
-  maintainers:
-    - jebrhansen+sbo@gmail.com
-  categories:
-    - graphics
-  vulnerable: true
 - repo: openmandriva_6_0
   subrepo: main/release
   srcname: blender
@@ -4420,6 +4452,22 @@
     - GPL-2.0-or-later
   categories:
     - Productivity/Graphics/3D Editors
+  vulnerable: true
+- repo: parrot
+  subrepo: parrot/main
+  srcname: blender
+  binnames:
+    - blender
+    - blender-data
+  visiblename: blender
+  version: 4.3.2
+  origversion: 4.3.2+dfsg-2
+  status: outdated
+  maintainers:
+    - debian-multimedia@lists.debian.org
+    - mfv@debian.org
+  categories:
+    - graphics
   vulnerable: true
 - repo: opensuse_tumbleweed
   subrepo: src-oss
@@ -4579,22 +4627,6 @@
     - mfv@debian.org
   vulnerable: true
 - repo: parrot
-  subrepo: parrot/main
-  srcname: blender
-  binnames:
-    - blender
-    - blender-data
-  visiblename: blender
-  version: 4.3.2
-  origversion: 4.3.2+dfsg-2
-  status: outdated
-  maintainers:
-    - debian-multimedia@lists.debian.org
-    - mfv@debian.org
-  categories:
-    - graphics
-  vulnerable: true
-- repo: parrot
   subrepo: parrot-updates/main
   srcname: blender
   binnames:
@@ -4674,13 +4706,6 @@
     - pkgsrc-users@netbsd.org
   categories:
     - graphics
-  vulnerable: true
-- repo: pld
-  srcname: blender
-  visiblename: blender
-  version: 5.2.2
-  origversion: 5.2.2-4
-  status: outdated
   vulnerable: true
 - repo: pureos_byzantium
   subrepo: byzantium/main
@@ -4800,6 +4825,17 @@
   categories:
     - Graphics
   vulnerable: true
+- repo: slackbuilds
+  srcname: graphics/blender
+  visiblename: graphics/blender
+  version: 5.1.1
+  origversion: null
+  status: legacy
+  maintainers:
+    - jebrhansen+sbo@gmail.com
+  categories:
+    - graphics
+  vulnerable: true
 - repo: slitaz_i486
   srcname: blender
   binname: blender
@@ -4847,16 +4883,6 @@
     - GPL3
   categories:
     - graphics
-  vulnerable: true
-- repo: wikidata
-  srcname: Q173136
-  visiblename: Blender
-  version: "2.40"
-  origversion: null
-  status: legacy
-  summary: 3D computer graphics software (free and open-source)
-  licenses:
-    - GNU General Public License, version 3.0
   vulnerable: true
 - repo: slitaz_x86_64
   srcname: blender
@@ -4883,7 +4909,7 @@
   status: outdated
   summary: A fully integrated 3D graphics creation suite
   maintainers:
-    - jared@jaredcervantes.com
+    - harvey@getsol.us
   licenses:
     - GPL-2.0-or-later
     - EULA
@@ -4899,7 +4925,7 @@
   status: outdated
   summary: Debug symbols for blender
   maintainers:
-    - jared@jaredcervantes.com
+    - harvey@getsol.us
   licenses:
     - GPL-2.0-or-later
     - EULA
@@ -5107,16 +5133,6 @@
   categories:
     - universe/graphics
   vulnerable: true
-- repo: wikidata
-  srcname: Q173136
-  visiblename: Blender
-  version: "2.79"
-  origversion: null
-  status: legacy
-  summary: 3D computer graphics software (free and open-source)
-  licenses:
-    - GNU General Public License, version 3.0
-  vulnerable: true
 - repo: void_x86_64
   subrepo: x86_64
   srcname: blender
@@ -5154,7 +5170,7 @@
 - repo: wikidata
   srcname: Q173136
   visiblename: Blender
-  version: "2.66"
+  version: "2.40"
   origversion: null
   status: legacy
   summary: 3D computer graphics software (free and open-source)
@@ -5164,17 +5180,7 @@
 - repo: wikidata
   srcname: Q173136
   visiblename: Blender
-  version: "2.67"
-  origversion: null
-  status: legacy
-  summary: 3D computer graphics software (free and open-source)
-  licenses:
-    - GNU General Public License, version 3.0
-  vulnerable: true
-- repo: wikidata
-  srcname: Q173136
-  visiblename: Blender
-  version: "2.68"
+  version: "2.50"
   origversion: null
   status: legacy
   summary: 3D computer graphics software (free and open-source)
@@ -5355,6 +5361,16 @@
   srcname: Q173136
   visiblename: Blender
   version: 2.79b
+  origversion: null
+  status: legacy
+  summary: 3D computer graphics software (free and open-source)
+  licenses:
+    - GNU General Public License, version 3.0
+  vulnerable: true
+- repo: wikidata
+  srcname: Q173136
+  visiblename: Blender
+  version: "2.79"
   origversion: null
   status: legacy
   summary: 3D computer graphics software (free and open-source)
